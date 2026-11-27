@@ -1,0 +1,7 @@
+# Copy to `signing.properties` in the project root and fill in the real values.
+# The keystore itself is NOT in this repository - see README > Signing.
+# Use forward slashes in storeFile, even on Windows.
+storeFile=C:/Users/you/keys/files-release.jks
+storePassword=
+keyAlias=files
+keyPassword=

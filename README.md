@@ -59,6 +59,15 @@ fresh clone still produces an installable APK — just not one you should ship.
 Keep the keystore and its password backed up: losing it means the app can never
 be updated in place on a device that already has it installed.
 
+After cloning on a new machine, the steps are:
+
+1. Restore `files-release.jks` from your vault to a path outside the repo.
+2. `cp signing.properties.example signing.properties` and fill it in.
+3. `echo "sdk.dir=..." > local.properties`
+4. `./gradlew assembleRelease`
+5. Confirm the key is the right one:
+   `apksigner verify --print-certs app/build/outputs/apk/release/app-release.apk`
+
 ## Install on a phone
 
 1. Copy `app-release.apk` to the phone.
