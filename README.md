@@ -33,10 +33,31 @@ echo "sdk.dir=C:\\path\\to\\Android\\sdk" > local.properties
 ./gradlew assembleRelease
 ```
 
-The signed-for-testing APK lands in
-`app/build/outputs/apk/release/app-release.apk`.
-It is signed with the local debug key, which is fine for sideloading but must be
-replaced with your own key before publishing anywhere.
+The APK lands in `app/build/outputs/apk/release/app-release.apk`.
+
+### Signing
+
+Release signing is read from a `signing.properties` file in the project root,
+which is git-ignored:
+
+```properties
+storeFile=C:/path/to/release.jks
+storePassword=…
+keyAlias=files
+keyPassword=…
+```
+
+Create the key once (PKCS12 needs the key password to match the store password):
+
+```bash
+keytool -genkeypair -v -keystore release.jks -alias files \
+  -keyalg RSA -keysize 4096 -validity 10000 -storetype PKCS12
+```
+
+Without `signing.properties` the release build falls back to the debug key, so a
+fresh clone still produces an installable APK — just not one you should ship.
+Keep the keystore and its password backed up: losing it means the app can never
+be updated in place on a device that already has it installed.
 
 ## Install on a phone
 
