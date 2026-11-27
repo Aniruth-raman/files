@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand">#E9A13B</color>
+    <color name="brand_on">#241703</color>
+    <color name="brand_container">#3A2B12</color>
+    <color name="brand_on_container">#FFE0A8</color>
+
+    <color name="color_primary">#C07E12</color>
+    <color name="color_on_primary">#FFFFFF</color>
+    <color name="color_primary_container">#FFE2B0</color>
+    <color name="color_on_primary_container">#2A1A00</color>
+    <color name="color_secondary">#6B5B3E</color>
+    <color name="color_on_secondary">#FFFFFF</color>
+    <color name="color_secondary_container">#F4E3C6</color>
+    <color name="color_on_secondary_container">#251A00</color>
+
+    <color name="folder">#D9930F</color>
+    <color name="kind_image">#D2506A</color>
+    <color name="kind_video">#7C5BD1</color>
+    <color name="kind_audio">#2F7FC0</color>
+    <color name="kind_doc">#2E8B70</color>
+    <color name="kind_apk">#5E9E24</color>
+    <color name="kind_archive">#A56A34</color>
+    <color name="kind_other">#6E7683</color>
+
+    <color name="overlay_text">#FFFFFFFF</color>
+    <color name="tile_placeholder">#1F000000</color>
+    <color name="launcher_background">#1B1B1E</color>
+</resources>

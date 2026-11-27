@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <external-path name="external" path="." />
+    <root-path name="root" path="/storage" />
+    <files-path name="files" path="." />
+</paths>
